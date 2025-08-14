@@ -2,6 +2,10 @@
 
 A simple web application that generates informative content on any topic using Google's Gemini AI.
 
+## 🎥 Demo Video
+
+Watch the application in action: [Demo Video](https://drive.google.com/file/d/1d2odUCycf1PkylmH9QSeWSXBoltTTg_X/view?usp=drive_link)
+
 ## Features
 
 - Clean, responsive web interface
